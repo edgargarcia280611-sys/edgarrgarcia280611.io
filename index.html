@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta de Cumpleaños Coreana 🌸</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+
+    height:100vh;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+    rgba(255,240,245,0.85),
+    rgba(255,230,240,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1528360983277-13d401cdc186");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* Flores cayendo */
+
+.flor{
+
+    position:absolute;
+    top:-50px;
+    font-size:35px;
+    animation:caer linear infinite;
+
+}
+
+@keyframes caer{
+
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+
+}
+
+
+/* Contenedor principal */
+
+.contenedor{
+
+    width:90%;
+    max-width:1200px;
+
+    height:85vh;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+/* Carta */
+
+.carta{
+
+    width:70%;
+
+    min-height:75%;
+
+    background:
+    rgba(255,255,255,0.92);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:
+    0 0 35px rgba(255,120,160,0.5);
+
+    text-align:center;
+
+    transform:scale(0);
+
+    animation:abrirCarta 1.8s forwards;
+
+    border:5px solid #ffd1dc;
+
+}
+
+@keyframes abrirCarta{
+
+    0%{
+        transform:scale(0);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+
+/* Titulo */
+
+h1{
+
+    color:#d94f87;
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+    animation:brillo 2s infinite alternate;
+
+}
+
+@keyframes brillo{
+
+    from{
+        text-shadow:0 0 5px pink;
+    }
+
+    to{
+        text-shadow:0 0 25px #ff69b4;
+    }
+
+}
+
+
+/* Texto de carta */
+
+.texto{
+
+    height:300px;
+
+    overflow:auto;
+
+    padding:25px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#555;
+
+    background:#fff7fa;
+
+    border-radius:20px;
+
+}
+
+
+/* Fotos laterales */
+
+.foto{
+
+    width:180px;
+
+    height:260px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:8px solid white;
+
+    box-shadow:
+    0 0 20px #ffb6c1;
+
+    animation:flotar 3s infinite alternate;
+
+}
+
+
+@keyframes flotar{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+.izquierda{
+
+    position:absolute;
+
+    left:0;
+
+}
+
+
+.derecha{
+
+    position:absolute;
+
+    right:0;
+
+}
+
+
+/* Botón */
+
+
+button:hover{
+
+    background:#ff8fab;
+
+    transform:scale(1.1);
+
+}
+
+</style>
+<!-- Música de fondo -->
+
+<audio id="musica" auto play loop>
+
+    <!-- Cambia "musica.mp3" por el nombre de tu canción -->
+    <source src="Carla Morrison - Compartir (letra) (1).mp3" type="audio/mpeg">
+
+</audio>
+
+
+<!-- Flores decorativas -->
+
+<div class="flor" style="left:5%; animation-duration:8s;">🌸</div>
+<div class="flor" style="left:15%; animation-duration:12s;">🌸</div>
+<div class="flor" style="left:25%; animation-duration:10s;">🌸</div>
+<div class="flor" style="left:40%; animation-duration:14s;">🌸</div>
+<div class="flor" style="left:55%; animation-duration:9s;">🌸</div>
+<div class="flor" style="left:70%; animation-duration:13s;">🌸</div>
+<div class="flor" style="left:85%; animation-duration:11s;">🌸</div>
+
+
+<div class="contenedor">
+
+
+    <!-- Foto izquierda -->
+
+    <img 
+    class="foto izquierda"
+    src="https://i.pinimg.com/736x/bb/ff/1d/bbff1de9b62faed90417193d10d70176.jpg"
+    alt="Foto izquierda">
+
+
+    <!-- Carta central -->
+
+    <div class="carta">
+
+        <h1>
+            🌸 Feliz Cumpleaños 🌸
+        </h1>
+
+
+        <div class="decoracion">
+
+            🎎 ✨ 🌸 🏮 🌸 ✨ 🎎
+
+        </div>
+
+
+        <div class="texto">
+
+            <p>
+
+            Rocío
+
+            </p>
+
+            <br>
+
+            <p>
+
+           Feliz cumpleaños a la niña mas hermosa del mundo💖💖,
+           espero que en este día tan especial te la pases de la
+           mejor manera posible,
+
+            hoy hace 17 años nació la persona que iba a hacer un 
+            monton de cambios hermosos  en la vida de muchas personas, 
+            gracias por aparecer en mi vida y darme montones
+            de recuerdos bonitos.
+            
+           
+
+            </p>
+
+            <br>
+
+            <p>
+
+             Siempre agradeceré a Dios por dejar que llegaras a mi
+             vida y ma mejoraras,Gracias por todas esas sonrisas 
+             que me regalaste,por estar para mi en los momentos 
+             que lo necesitaba.
+             
+            tu eres muy  pero muy especial para mi y siempre te 
+            llevare en mi corazón y en mi mente a donde sea que vaya, 
+            Siempre podrás contar con un amigo para que te apoye 
+            en todo lo que necesites, Feliz cumpleaños Rocío, que 
+            Dios te bendiga, Te quiero un montón enserio💗💗
+
+            </p>
+
+            <br>
+
+            <p>
+
+            Con mucho cariño:
+
+            <br><br>
+
+            ✨ Edgarin✨
+
+            </p>
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+    <!-- Foto derecha -->
+
+    <img 
+    class="foto derecha"
+    src="https://ih1.redbubble.net/image.5051242345.3586/flat,750x,075,f-pad,750x1000,f8f8f8.u2.jpg"
+    alt="Foto derecha">
+
+
+</div>
+
+</head>
+
+<script>
+
+// Abrir carta y reproducir música
+
+
+
+
+
+// Crear más flores de cerezo automáticamente
+
+function crearFlores(){
+
+    let flor = document.createElement("div");
+
+    flor.classList.add("flor");
+
+    flor.innerHTML="🌸";
+
+    flor.style.left=Math.random()*100+"%";
+
+    flor.style.animationDuration=
+    (5 + Math.random()*8)+"s";
+
+    flor.style.fontSize=
+    (20 + Math.random()*30)+"px";
+
+    document.body.appendChild(flor);
+
+
+    setTimeout(()=>{
+
+        flor.remove();
+
+    },12000);
+
+}
+
+
+
+setInterval(crearFlores,800);
+
+
+
+
+// Efecto de movimiento suave en las fotos
+
+let fotos=document.querySelectorAll(".foto");
+
+fotos.forEach((foto)=>{
+
+    foto.addEventListener("mouseenter",()=>{
+
+        foto.style.transform="scale(1.1) rotate(3deg)";
+
+    });
+
+
+    foto.addEventListener("mouseleave",()=>{
+
+        foto.style.transform="scale(1)";
+
+    });
+
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>
+<body>
+
